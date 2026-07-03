@@ -1,0 +1,1 @@
+UPD 2026-07-03_12:00:00 FHEM/74_WhatsAppMCP.pm
